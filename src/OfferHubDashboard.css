@@ -1,0 +1,171 @@
+/* OfferHubDashboard custom styles */
+
+.offerhub-container {
+  display: flex;
+  height: 100vh;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f9fafb;
+}
+
+.offerhub-sidebar {
+  width: 240px;
+  background: #fff;
+  border-right: 1px solid #e5e7eb;
+  box-shadow: 2px 0 8px 0 rgba(0, 0, 0, 0.03);
+  z-index: 2;
+}
+
+.offerhub-sidebar-title {
+  padding: 1.5rem 1rem 1rem 1.5rem;
+  font-weight: bold;
+  font-size: 22px;
+  color: #2563eb;
+}
+
+.offerhub-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.offerhub-sidebar li {
+  padding: 1rem 1.5rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  color: #111827;
+  border-left: 4px solid transparent;
+  font-weight: 500;
+}
+
+.offerhub-sidebar li.active,
+.offerhub-sidebar li:hover {
+  background: #eef2ff;
+  color: #2563eb;
+  border-left: 4px solid #2563eb;
+}
+
+.offerhub-main {
+  flex: 1;
+  padding: 2rem 2.5rem;
+  overflow-y: auto;
+  background-color: #f9fafb;
+}
+
+.offerhub-cards {
+  display: flex;
+  gap: 1.5rem;
+  margin: 1.5rem 0 2rem 0;
+}
+
+.offerhub-card {
+  background: #ffffff;
+  padding: 1.5rem 1.2rem;
+  flex: 1;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  border: 1px solid #e5e7eb;
+  min-width: 160px;
+  transition: box-shadow 0.2s ease-in-out;
+}
+
+.offerhub-card:hover {
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.1);
+}
+
+.offerhub-card h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.offerhub-card p {
+  font-size: 1.7rem;
+  font-weight: bold;
+  margin: 0 0 0.2rem 0;
+  color: #111827;
+}
+
+.offerhub-card small {
+  color: #6b7280;
+}
+
+.offerhub-charts {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.offerhub-chart-box {
+  flex: 1;
+  background: #f3f4f6;
+  height: 200px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+  color: #6b7280;
+}
+
+.offerhub-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+  margin-bottom: 1.5rem;
+}
+
+.offerhub-table th,
+.offerhub-table td {
+  padding: 0.9rem 1rem;
+  text-align: left;
+}
+
+.offerhub-table th {
+  background: #f9fafb;
+  color: #374151;
+  font-weight: 600;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.offerhub-table tr:not(:last-child) {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.offerhub-table td {
+  color: #111827;
+}
+
+.offerhub-table td svg {
+  margin-right: 0.6rem;
+  cursor: pointer;
+  color: #6b7280;
+  transition: color 0.2s;
+}
+
+.offerhub-table td svg:hover {
+  color: #ef4444;
+}
+
+.offerhub-add-btn {
+  margin-bottom: 1rem;
+  background: #2563eb;
+  color: #fff;
+  padding: 0.55rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.offerhub-add-btn:hover {
+  background: #1e40af;
+}
